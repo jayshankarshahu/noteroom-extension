@@ -1,0 +1,155 @@
+.topBar {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-md);
+  height: 48px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+  gap: var(--space-sm);
+}
+
+.toggleSidebar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 16px;
+  transition: background 0.15s ease, color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.toggleSidebar:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.titleInput {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: transparent;
+  border: none;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease;
+  min-width: 0;
+}
+
+.titleInput:hover {
+  background: var(--bg-hover);
+}
+
+.titleInput:focus {
+  background: var(--bg-hover);
+  outline: none;
+}
+
+.titleInput::placeholder {
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-shrink: 0;
+}
+
+.shareButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  color: var(--accent);
+  background: var(--tag-bg);
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.shareButton:hover {
+  background: var(--accent-glow);
+}
+
+.shareButton:active {
+  transform: scale(0.97);
+}
+
+.titleContainer {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.sharedIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: var(--space-xs);
+  margin-right: 4px;
+  flex-shrink: 0;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 4px var(--accent-glow));
+}
+
+.suggestionPill {
+  position: absolute;
+  top: 100%;
+  left: 8px;
+  margin-top: 6px;
+  background: rgba(22, 22, 22, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 168, 71, 0.35);
+  padding: 8px 12px;
+  border-radius: var(--radius-md, 8px);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-family: var(--font-ui);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 0 1px rgba(255, 255, 255, 0.1);
+  z-index: 9999;
+  cursor: pointer;
+  max-width: 320px;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  animation: slideDownFade 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.suggestionPill:hover {
+  background: rgba(30, 30, 30, 0.98);
+  border-color: var(--accent);
+}
+
+.suggestionLightbulb {
+  font-size: 14px;
+}
+
+.suggestionText {
+  color: var(--accent);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

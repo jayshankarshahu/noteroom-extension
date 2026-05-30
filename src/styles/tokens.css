@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap');
+
+:root {
+  /* Backgrounds */
+  --bg-primary: #191919;
+  --bg-secondary: #202020;
+  --bg-surface: #202020;
+  --bg-hover: #2F3438;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #9B9B9B;
+  --text-muted: #6b6b6b;
+
+  /* Accent — Gold family */
+  --accent: #d4a847;
+  --accent-hover: #b58c30;
+  --accent-glow: rgba(212, 168, 71, 0.18);
+
+  /* Borders & surfaces */
+  --border: #2F3438;
+  --border-color: #2F3438;
+  --tag-bg: rgba(212, 168, 71, 0.12);
+  --tag-text: #d4a847;
+
+  /* Semantic */
+  --danger: #BE524B;
+  --success: #4F9768;
+  --accent-red: #BE524B;
+  --accent-green: #4F9768;
+  --accent-blue: #d4a847;
+  --accent-blue-hover: #b58c30;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Typography */
+  --font-ui: 'Inter', sans-serif;
+  --font-editor: 'iA Writer Quattro', 'Courier Prime', monospace;
+  --font-display: 'Syne', sans-serif;
+}
+
+/* Global Reset */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-glow);
+  color: var(--text-primary);
+}
+
+/* Focus outline */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Button reset */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  color: var(--text-primary);
+}
+
+/* Input reset */
+input, textarea {
+  border: none;
+  background: none;
+  font-family: var(--font-ui);
+  color: var(--text-primary);
+}
+
+input:focus, textarea:focus {
+  outline: none;
+}

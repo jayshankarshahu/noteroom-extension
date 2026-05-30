@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "NoteRoom",
+  "version": "1.0.0",
+  "description": "Peer-to-peer collaborative notes. No login. No server. Your data stays yours.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_title": "Open NoteRoom"
+  },
+  "background": {
+    "service_worker": "src/background.ts"
+  },
+  "chrome_url_overrides": {},
+  "web_accessible_resources": [
+    {
+      "resources": ["src/pages/notepad/notepad.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
