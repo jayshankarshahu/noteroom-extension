@@ -148,8 +148,17 @@ const EditorComponent: React.FC<EditorProps> = ({
           const collabService = ctx.get(collabServiceCtx);
           collabService
             .bindDoc(ydoc)
-            .setAwareness(awareness)
-            .connect();
+            .setAwareness(awareness);
+
+          // Seed the Y.Doc with existing content if present (room creator).
+          // applyTemplate checks if the Yjs fragment is empty before applying,
+          // so for joiners (initialContent='') this is a no-op and they
+          // receive content via Yjs sync from the creator.
+          if (initialContent) {
+            collabService.applyTemplate(initialContent);
+          }
+
+          collabService.connect();
         });
       }
 

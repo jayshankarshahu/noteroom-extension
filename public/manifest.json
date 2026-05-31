@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "NoteRoom",
+  "name": "NoteRoom — Collaborative Notes, No Login Required",
   "version": "1.0.0",
   "description": "Peer-to-peer collaborative notes. No login. No server. Your data stays yours.",
   "permissions": [
